@@ -1,0 +1,1153 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6fc;
+    color: #202944;
+}
+
+/* ENCABEZADO */
+
+header {
+    background: white;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+.logo {
+    color: #4d65df;
+    font-size: 26px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    margin-left: 25px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #4d65df;
+}
+
+/* INICIO */
+
+.inicio {
+    min-height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 20px;
+    background: linear-gradient(
+        135deg,
+        #e5eaff,
+        #eee7ff
+    );
+}
+
+.contenido {
+    max-width: 750px;
+}
+
+.contenido h1 {
+    font-size: 45px;
+    margin-bottom: 20px;
+    color: #202944;
+}
+
+.contenido p {
+    font-size: 18px;
+    line-height: 1.7;
+    color: #626b80;
+    margin-bottom: 35px;
+}
+
+/* BOTONES */
+
+.botones {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    background: #4d65df;
+    color: white;
+    padding: 16px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #3049c4;
+    transform: translateY(-3px);
+}
+
+.btn-secundario {
+    background: #8064d8;
+}
+
+.btn-secundario:hover {
+    background: #6549bd;
+}
+
+/* PIE DE PAGINA */
+
+footer {
+    background: #202944;
+    color: white;
+    text-align: center;
+    padding: 22px;
+}
+
+/* ADAPTACION A CELULARES */
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav a {
+        margin: 5px;
+    }
+
+    .contenido h1 {
+        font-size: 32px;
+    }
+}
+/* =================================
+   PARTICIPANTES - TEMA OSCURO
+================================= */
+
+.tema-oscuro {
+    min-height: 85vh;
+    padding: 70px 7%;
+    text-align: center;
+
+    background: linear-gradient(
+        135deg,
+        #080b18,
+        #11172b,
+        #1a1230
+    );
+
+    color: white;
+}
+
+.tema-oscuro h1 {
+    font-size: 42px;
+    color: #ffffff;
+    margin-bottom: 15px;
+}
+
+.tema-oscuro > p {
+    color: #aab1c5;
+    font-size: 17px;
+    margin-bottom: 50px;
+}
+
+/* CONTENEDOR DE TARJETAS */
+
+.tema-oscuro .contenedor-participantes {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+/* TARJETAS */
+
+.tema-oscuro .tarjeta {
+    background: linear-gradient(
+        145deg,
+        #1b2238,
+        #111729
+    );
+
+    padding: 45px 20px;
+
+    border: 1px solid #343b59;
+    border-radius: 18px;
+
+    box-shadow: 0 8px 25px rgba(0,0,0,0.4);
+
+    transition: all 0.3s ease;
+}
+
+/* EFECTO AL PASAR EL MOUSE */
+
+.tema-oscuro .tarjeta:hover {
+    transform: translateY(-10px);
+
+    border-color: #8b5cf6;
+
+    box-shadow: 0 10px 30px
+    rgba(139, 92, 246, 0.25);
+}
+
+/* TITULOS */
+
+.tema-oscuro .tarjeta h2 {
+    color: #a78bfa;
+    font-size: 23px;
+    margin-bottom: 20px;
+}
+
+.tema-oscuro .tarjeta h3 {
+    color: #d4d8e7;
+    font-size: 16px;
+    margin-bottom: 30px;
+}
+
+/* BOTONES */
+
+.tema-oscuro .btn {
+    display: inline-block;
+
+    background: linear-gradient(
+        90deg,
+        #6d45d8,
+        #9859e8
+    );
+
+    color: white;
+    padding: 13px 22px;
+
+    border-radius: 9px;
+    text-decoration: none;
+
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+.tema-oscuro .btn:hover {
+    background: linear-gradient(
+        90deg,
+        #9859e8,
+        #bd83ff
+    );
+
+    box-shadow: 0 0 18px
+    rgba(167, 139, 250, 0.5);
+}
+
+/* ADAPTACION A CELULARES */
+
+@media (max-width: 768px) {
+
+    .tema-oscuro .contenedor-participantes {
+        grid-template-columns: 1fr;
+    }
+
+    .tema-oscuro h1 {
+        font-size: 32px;
+    }
+
+}
+/* CURRICULUM TEMATICA OSCURA */
+
+.cv-oscuro {
+    background: #080b18;
+    color: white;
+}
+
+.cv-contenedor {
+    max-width: 1100px;
+    margin: 50px auto;
+    padding: 20px;
+
+    display: grid;
+    grid-template-columns: 320px 1fr;
+    gap: 25px;
+}
+
+.cv-perfil,
+.cv-informacion {
+    background: #151d32;
+    border: 1px solid #343b59;
+    border-radius: 18px;
+    padding: 30px;
+}
+
+.cv-perfil {
+    text-align: center;
+}
+
+.cv-foto {
+    width: 120px;
+    height: 120px;
+    background: linear-gradient(135deg, #7046d8, #a66bea);
+    border-radius: 50%;
+    margin: 0 auto 25px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 35px;
+    font-weight: bold;
+}
+
+.cv-perfil h1 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.cv-perfil p {
+    color: #aab1c5;
+    margin: 12px 0;
+}
+
+.cv-contacto {
+    text-align: left;
+    border-top: 1px solid #343b59;
+    margin-top: 30px;
+    padding-top: 20px;
+}
+
+.cv-contacto h3 {
+    color: #a78bfa;
+}
+
+.cv-contacto p {
+    font-size: 14px;
+}
+
+.cv-informacion h2 {
+    color: #a78bfa;
+    margin-bottom: 12px;
+    margin-top: 25px;
+}
+
+.cv-informacion h2:first-child {
+    margin-top: 0;
+}
+
+.cv-informacion p,
+.cv-informacion li {
+    color: #c5cbe0;
+    line-height: 1.8;
+}
+
+.cv-informacion ul {
+    padding-left: 25px;
+}
+
+.cv-informacion .btn {
+    margin-top: 30px;
+}
+
+@media(max-width: 750px) {
+    .cv-contenedor {
+        grid-template-columns: 1fr;
+    }
+}
+/* ===== PÁGINA DE ALQUILER DE PELÍCULAS ===== */
+
+.peliculas-page {
+    background: #080b18;
+    color: white;
+    min-height: 100vh;
+    padding: 40px 6%;
+}
+
+.peliculas-intro {
+    text-align: center;
+    padding: 35px 15px;
+}
+
+.peliculas-intro h1 {
+    font-size: 38px;
+    color: #a78bfa;
+    margin-bottom: 12px;
+}
+
+.peliculas-intro p {
+    color: #c5cbe0;
+}
+
+.buscador-peliculas {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 30px auto;
+    max-width: 750px;
+}
+
+.buscador-peliculas input,
+.buscador-peliculas select {
+    padding: 14px;
+    border-radius: 10px;
+    border: 1px solid #444b69;
+    background: #151d32;
+    color: white;
+    font-size: 15px;
+    width: 100%;
+}
+
+.titulo-catalogo {
+    text-align: center;
+    color: #a78bfa;
+    margin: 40px 0 25px;
+}
+
+.catalogo-peliculas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.pelicula {
+    background: #151d32;
+    border: 1px solid #343b59;
+    border-radius: 16px;
+    padding: 18px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.pelicula:hover {
+    transform: translateY(-7px);
+    border-color: #a78bfa;
+}
+
+.poster {
+    height: 190px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 18px;
+    padding: 10px;
+}
+
+.poster-1 {
+    background: linear-gradient(135deg, #8b1e3f, #251044);
+}
+
+.poster-2 {
+    background: linear-gradient(135deg, #e68a32, #773c8d);
+}
+
+.poster-3 {
+    background: linear-gradient(135deg, #171717, #8b0000);
+}
+
+.poster-4 {
+    background: linear-gradient(135deg, #064663, #512da8);
+}
+
+.pelicula h3 {
+    margin-bottom: 12px;
+    color: white;
+}
+
+.pelicula p {
+    color: #b8bfd4;
+    min-height: 48px;
+    line-height: 1.5;
+}
+
+.pelicula strong {
+    display: block;
+    color: #a78bfa;
+    font-size: 20px;
+    margin: 15px;
+}
+
+.btn-alquilar {
+    background: linear-gradient(135deg, #7046d8, #a66bea);
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 9px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-alquilar:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px #7046d8;
+}
+
+.resumen-alquiler {
+    background: #151d32;
+    border: 1px solid #343b59;
+    border-radius: 16px;
+    padding: 25px;
+    margin: 50px auto 20px;
+    max-width: 750px;
+}
+
+.resumen-alquiler h2 {
+    color: #a78bfa;
+    margin-bottom: 20px;
+}
+
+.resumen-alquiler li {
+    color: #c5cbe0;
+    margin: 12px 0;
+}
+
+.resumen-alquiler p {
+    margin: 20px 0;
+    font-size: 19px;
+}
+
+#totalAlquiler {
+    color: #a78bfa;
+}
+
+@media(max-width: 600px) {
+    .buscador-peliculas {
+        flex-direction: column;
+    }
+
+    .peliculas-intro h1 {
+        font-size: 29px;
+    }
+}
+/* FORMULARIO DE CLIENTES */
+
+.formulario-cliente,
+.historial-alquiler {
+    background: #151d32;
+    border: 1px solid #343b59;
+    border-radius: 16px;
+    padding: 25px;
+    margin: 25px auto;
+    max-width: 850px;
+}
+
+.formulario-cliente h2,
+.historial-alquiler h2 {
+    color: #a78bfa;
+    margin-bottom: 20px;
+}
+
+.campos-cliente {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+}
+
+.campos-cliente input {
+    padding: 14px;
+    border-radius: 9px;
+    border: 1px solid #444b69;
+    background: #080b18;
+    color: white;
+    width: 100%;
+}
+
+.historial-item {
+    background: #202a44;
+    border-radius: 10px;
+    padding: 18px;
+    margin: 12px 0;
+    color: #dce1f5;
+    line-height: 1.8;
+}
+
+.historial-item strong {
+    color: #a78bfa;
+}
+/* ===== PANEL DE ADMINISTRACIÓN ===== */
+
+.admin-page {
+    background: #080b18;
+    color: white;
+    min-height: 100vh;
+    padding: 40px 6%;
+}
+
+.admin-intro {
+    text-align: center;
+    padding: 35px 10px;
+}
+
+.admin-intro h1 {
+    color: #a78bfa;
+    font-size: 36px;
+    margin-bottom: 12px;
+}
+
+.admin-intro p {
+    color: #c5cbe0;
+}
+
+.admin-titulo {
+    text-align: center;
+    color: #a78bfa;
+    margin: 35px 0 25px;
+}
+
+.admin-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 22px;
+}
+
+.admin-card {
+    background: #151d32;
+    border: 1px solid #343b59;
+    border-radius: 16px;
+    padding: 25px;
+    text-align: center;
+    text-decoration: none;
+    color: white;
+    transition: 0.3s;
+}
+
+.admin-card:hover {
+    transform: translateY(-6px);
+    border-color: #a78bfa;
+    box-shadow: 0 5px 20px #7046d833;
+}
+
+.admin-card span {
+    font-size: 40px;
+}
+
+.admin-card h3 {
+    color: #a78bfa;
+    margin: 15px 0;
+}
+
+.admin-card p {
+    color: #c5cbe0;
+    line-height: 1.5;
+}
+
+.admin-seccion {
+    background: #151d32;
+    border: 1px solid #343b59;
+    border-radius: 15px;
+    padding: 25px;
+    margin-top: 30px;
+    scroll-margin-top: 20px;
+}
+
+.admin-seccion h2 {
+    color: #a78bfa;
+    margin-bottom: 12px;
+}
+
+.admin-seccion p {
+    color: #c5cbe0;
+}
+
+@media(max-width: 600px) {
+    .admin-intro h1 {
+        font-size: 28px;
+    }
+}
+/* BOTÓN DE ADMINISTRADOR */
+
+.btn-admin {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 14px 25px;
+    background: linear-gradient(135deg, #7046d8, #a66bea);
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-admin:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 5px 20px #7046d855;
+}
+/* ======================================
+   DISEÑO PROFESIONAL DE POSTERES
+====================================== */
+
+.pelicula {
+    background: #171717;
+    border: 1px solid #303030;
+    border-radius: 14px;
+    overflow: hidden;
+    padding: 12px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.pelicula:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.45);
+    border-color: #e50914;
+}
+
+.poster {
+    width: 100%;
+    height: 300px;
+    overflow: hidden;
+    border-radius: 10px;
+    background: #252525;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 50px;
+}
+
+.imagen-pelicula {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+.pelicula:hover .imagen-pelicula {
+    transform: scale(1.05);
+}
+
+.pelicula h3 {
+    color: #ffffff;
+    margin: 14px 0 8px;
+}
+
+.pelicula p {
+    color: #cccccc;
+    font-size: 14px;
+    margin: 7px 0;
+}
+
+.pelicula .btn-alquilar {
+    width: 100%;
+    margin-top: 12px;
+    padding: 11px;
+    border: none;
+    border-radius: 8px;
+    background: #e50914;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.pelicula .btn-alquilar:hover {
+    background: #b80710;
+}
+
+.pelicula .btn-alquilar:disabled {
+    background: #555555;
+    cursor: not-allowed;
+}
+
+/* Adaptación para celulares */
+
+@media (max-width: 600px) {
+    .poster {
+        height: 250px;
+    }
+
+    .pelicula {
+        padding: 9px;
+    }
+}
+/* ==========================================
+   MEJORAS PROFESIONALES DEL CATALOGO
+   ========================================== */
+
+.peliculas-page {
+    background: #101010;
+    color: #ffffff;
+}
+
+/* PRESENTACION */
+
+.peliculas-page .peliculas-intro {
+    text-align: center;
+    padding: 65px 20px;
+    background:
+        linear-gradient(rgba(0,0,0,.72), rgba(0,0,0,.92)),
+        linear-gradient(135deg, #401014, #101010 65%);
+    border-bottom: 2px solid #e50914;
+}
+
+.peliculas-page .peliculas-intro h1 {
+    font-size: clamp(30px, 5vw, 48px);
+    margin-bottom: 15px;
+    color: #ffffff;
+}
+
+.peliculas-page .peliculas-intro p {
+    color: #cccccc;
+    font-size: 17px;
+    max-width: 650px;
+    margin: 0 auto 25px;
+    line-height: 1.7;
+}
+
+.peliculas-page .btn-admin {
+    display: inline-block;
+    background: #e50914;
+    color: white;
+    text-decoration: none;
+    padding: 13px 24px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.peliculas-page .btn-admin:hover {
+    background: #b80710;
+    transform: translateY(-3px);
+}
+
+/* SECCIONES */
+
+.peliculas-page main > section {
+    margin-bottom: 35px;
+}
+
+.peliculas-page .formulario-cliente,
+.peliculas-page .buscador-peliculas,
+.peliculas-page .catalogo-seccion,
+.peliculas-page .resumen-alquiler {
+    width: min(1100px, 92%);
+    margin: 35px auto;
+    padding: 25px;
+    background: #191919;
+    border: 1px solid #303030;
+    border-radius: 14px;
+    box-shadow: 0 8px 25px rgba(0,0,0,.25);
+}
+
+.peliculas-page main h2 {
+    color: #ffffff;
+    margin-bottom: 22px;
+    border-left: 4px solid #e50914;
+    padding-left: 12px;
+}
+
+/* DATOS DEL CLIENTE */
+
+.peliculas-page .campos-cliente {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.peliculas-page .campos-cliente label {
+    display: block;
+    margin-bottom: 9px;
+    color: #dddddd;
+    font-weight: bold;
+}
+
+.peliculas-page .campos-cliente input,
+.peliculas-page .buscador-peliculas input,
+.peliculas-page .buscador-peliculas select {
+    width: 100%;
+    padding: 13px;
+    background: #252525;
+    color: white;
+    border: 1px solid #444444;
+    border-radius: 8px;
+    outline: none;
+    font-size: 15px;
+}
+
+.peliculas-page .campos-cliente input:focus,
+.peliculas-page .buscador-peliculas input:focus,
+.peliculas-page .buscador-peliculas select:focus {
+    border-color: #e50914;
+    box-shadow: 0 0 0 2px rgba(229,9,20,.15);
+}
+
+/* BUSCADOR */
+
+.peliculas-page .buscador-peliculas {
+    display: grid;
+    grid-template-columns: 1fr 250px;
+    gap: 15px;
+}
+
+.peliculas-page .buscador-peliculas h2 {
+    grid-column: 1 / -1;
+    margin-bottom: 5px;
+}
+
+/* CATALOGO */
+
+.peliculas-page .catalogo-peliculas {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+    gap: 24px;
+}
+
+/* TARJETAS */
+
+.peliculas-page .pelicula {
+    background: #222222;
+    border: 1px solid #363636;
+    border-radius: 13px;
+    overflow: hidden;
+    padding: 12px;
+    transition: transform .3s, box-shadow .3s, border-color .3s;
+}
+
+.peliculas-page .pelicula:hover {
+    transform: translateY(-7px);
+    border-color: #e50914;
+    box-shadow: 0 12px 28px rgba(229,9,20,.16);
+}
+
+/* POSTER */
+
+.peliculas-page .poster {
+    height: 300px;
+    width: 100%;
+    background: #303030;
+    border-radius: 9px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.peliculas-page .imagen-pelicula {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform .4s;
+}
+
+.peliculas-page .pelicula:hover .imagen-pelicula {
+    transform: scale(1.06);
+}
+
+/* INFORMACION DE PELICULAS */
+
+.peliculas-page .pelicula h3 {
+    color: #ffffff;
+    font-size: 18px;
+    margin: 15px 0 10px;
+}
+
+.peliculas-page .pelicula p {
+    color: #cccccc;
+    font-size: 14px;
+    line-height: 1.5;
+    margin: 8px 0;
+}
+
+/* BOTON SELECCIONAR */
+
+.peliculas-page .pelicula .btn-alquilar {
+    width: 100%;
+    margin-top: 12px;
+    padding: 12px;
+    background: #e50914;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.peliculas-page .pelicula .btn-alquilar:hover {
+    background: #b80710;
+}
+
+.peliculas-page .pelicula .btn-alquilar:disabled {
+    background: #555555;
+    cursor: not-allowed;
+}
+
+/* RESUMEN */
+
+.peliculas-page .resumen-alquiler ul {
+    padding-left: 25px;
+    line-height: 2;
+    color: #dddddd;
+}
+
+.peliculas-page .resumen-alquiler h3 {
+    color: #ffffff;
+    margin-top: 20px;
+}
+
+.peliculas-page .resumen-alquiler h3 span {
+    color: #e50914;
+}
+
+.peliculas-page #confirmarAlquiler {
+    width: 100%;
+    max-width: 350px;
+    padding: 15px;
+    margin-top: 15px;
+    background: #e50914;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.peliculas-page #confirmarAlquiler:hover {
+    background: #b80710;
+}
+
+.peliculas-page #confirmarAlquiler:disabled {
+    opacity: .6;
+    cursor: wait;
+}
+
+/* COMPROBANTE */
+
+.peliculas-page .comprobante {
+    width: min(650px, 92%);
+    margin: 35px auto;
+    padding: 20px;
+    background: #ffffff;
+    color: #222222;
+    border-radius: 12px;
+}
+
+.peliculas-page .comprobante-contenido {
+    color: #222222;
+    padding: 20px;
+}
+
+.peliculas-page .comprobante h2,
+.peliculas-page .comprobante h3,
+.peliculas-page .comprobante p {
+    color: #222222;
+}
+
+.peliculas-page .comprobante button {
+    background: #e50914;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+/* PIE DE PAGINA */
+
+.peliculas-page footer {
+    text-align: center;
+    padding: 25px 15px;
+    background: #080808;
+    color: #aaaaaa;
+    border-top: 1px solid #333333;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 700px) {
+
+    .peliculas-page .campos-cliente {
+        grid-template-columns: 1fr;
+    }
+
+    .peliculas-page .buscador-peliculas {
+        grid-template-columns: 1fr;
+    }
+
+    .peliculas-page .catalogo-peliculas {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .peliculas-page .poster {
+        height: 220px;
+    }
+
+    .peliculas-page .pelicula {
+        padding: 8px;
+    }
+
+    .peliculas-page .pelicula h3 {
+        font-size: 15px;
+    }
+
+    .peliculas-page .pelicula p {
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 380px) {
+
+    .peliculas-page .catalogo-peliculas {
+        grid-template-columns: 1fr;
+    }
+
+    .peliculas-page .poster {
+        height: 280px;
+    }
+}
+
+/* IMPRESION DEL COMPROBANTE */
+
+@media print {
+
+    body * {
+        visibility: hidden;
+    }
+
+    #comprobante,
+    #comprobante * {
+        visibility: visible;
+    }
+
+    #comprobante {
+        display: block !important;
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        margin: 0;
+        box-shadow: none;
+    }
+
+    #imprimirComprobante {
+        display: none;
+    }
+}
+/* BOTON QUITAR PELICULA */
+
+.peliculas-page .btn-quitar-pelicula {
+    margin-left: 12px;
+    padding: 7px 12px;
+    background: #b80710;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.peliculas-page .btn-quitar-pelicula:hover {
+    background: #e50914;
+}
+
+.peliculas-page #listaSeleccionadas li {
+    margin-bottom: 12px;
+}

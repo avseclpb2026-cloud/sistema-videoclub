@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Catálogo de Películas - Videoclub</title>
+
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body class="peliculas-page">
+
+    <header class="encabezado">
+
+        <h1>🎬 Videoclub</h1>
+
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="participantes.html">Participantes</a>
+            <a href="peliculas.html">Películas</a>
+            <a href="administrador.html">Administrador</a>
+        </nav>
+
+    </header>
+
+    <main>
+
+        <section class="peliculas-intro">
+
+            <h1>Catálogo de películas</h1>
+
+            <p>
+                Explora nuestro catálogo, selecciona tus películas
+                favoritas y realiza tu alquiler.
+            </p>
+
+            <a href="administrador.html" class="btn-admin">
+                ⚙ Panel de Administrador
+            </a>
+
+        </section>
+
+        <section class="formulario-cliente">
+
+            <h2>👤 Datos del cliente</h2>
+
+            <div class="campos-cliente">
+
+                <div>
+                    <label for="nombreCliente">Nombre completo</label>
+
+                    <input
+                        type="text"
+                        id="nombreCliente"
+                        placeholder="Escribe tu nombre"
+                    >
+                </div>
+
+                <div>
+                    <label for="ciCliente">Carnet de identidad</label>
+
+                    <input
+                        type="text"
+                        id="ciCliente"
+                        placeholder="Escribe tu CI"
+                    >
+                </div>
+
+                <div>
+                    <label for="telefonoCliente">Teléfono</label>
+
+                    <input
+                        type="tel"
+                        id="telefonoCliente"
+                        placeholder="Escribe tu teléfono"
+                    >
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="buscador-peliculas">
+
+            <h2>🔎 Buscar películas</h2>
+
+            <input
+                type="text"
+                id="buscarPelicula"
+                placeholder="Buscar película por nombre..."
+            >
+
+            <select id="filtrarGenero">
+
+                <option value="todos">Todos los géneros</option>
+                <option value="accion">Acción</option>
+                <option value="comedia">Comedia</option>
+                <option value="terror">Terror</option>
+
+                <option value="ciencia ficcion">
+                    Ciencia ficción
+                </option>
+
+            </select>
+
+        </section>
+
+        <section class="catalogo-seccion">
+
+            <h2>🎥 Películas disponibles</h2>
+
+            <div
+                id="catalogoPeliculas"
+                class="catalogo-peliculas">
+
+                <p>Cargando películas...</p>
+
+            </div>
+
+        </section>
+
+        <section class="resumen-alquiler">
+
+            <h2>🛒 Resumen de alquiler</h2>
+
+            <p>Películas seleccionadas:</p>
+
+            <ul id="listaSeleccionadas">
+
+                <li>Aún no has seleccionado películas.</li>
+
+            </ul>
+
+            <h3>
+                Total:
+                <span id="totalAlquiler">Bs. 0.00</span>
+            </h3>
+
+            <button
+                type="button"
+                id="confirmarAlquiler">
+
+                Confirmar alquiler
+
+            </button>
+
+        </section>
+
+        <section
+            id="comprobante"
+            class="comprobante"
+            style="display: none;">
+
+            <div class="comprobante-contenido">
+
+                <h2>🎬 VIDEOCLUB</h2>
+
+                <h3>Comprobante de alquiler</h3>
+
+                <hr>
+
+                <p>
+                    <strong>Cliente:</strong>
+                    <span id="reciboNombre"></span>
+                </p>
+
+                <p>
+                    <strong>CI:</strong>
+                    <span id="reciboCI"></span>
+                </p>
+
+                <p>
+                    <strong>Teléfono:</strong>
+                    <span id="reciboTelefono"></span>
+                </p>
+
+                <hr>
+
+                <h3>Películas alquiladas:</h3>
+
+                <ul id="reciboPeliculas"></ul>
+
+                <h2 id="reciboTotal"></h2>
+
+                <p id="reciboFecha"></p>
+
+                <p class="mensaje-recibo">
+                    ¡Gracias por preferir nuestro videoclub!
+                </p>
+
+                <button
+                    type="button"
+                    id="imprimirComprobante">
+
+                    🖨 Imprimir comprobante
+
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+
+        <p>
+            Videoclub © 2026 - Todos los derechos reservados
+        </p>
+
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="js/supabase.js"></script>
+    <script src="js/peliculas.js"></script>
+
+</body>
+
+</html>

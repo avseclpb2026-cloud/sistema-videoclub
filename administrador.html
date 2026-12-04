@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Administrador - Videoclub</title>
+
+    <link rel="stylesheet" href="css/estilos.css">
+    <link rel="stylesheet" href="css/admin.css">
+</head>
+
+<body class="admin-body">
+
+    <!-- ENCABEZADO -->
+
+    <header>
+        <h1>VIDECLUB ADMIN</h1>
+
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="participantes.html">Participantes</a>
+            <a href="peliculas.html">Películas</a>
+        </nav>
+    </header>
+
+    <!-- ACCESO ADMINISTRADOR -->
+
+    <section id="loginAdmin" class="admin-seccion">
+
+        <h2>Acceso de Administrador</h2>
+
+        <p>Ingresa tus credenciales para continuar.</p>
+
+        <form id="formLogin">
+
+            <label for="correoAdmin">Correo electrónico</label>
+
+            <input
+                type="email"
+                id="correoAdmin"
+                placeholder="Ingresa tu correo"
+                required
+            >
+
+            <label for="passwordAdmin">Contraseña</label>
+
+            <input
+                type="password"
+                id="passwordAdmin"
+                placeholder="Ingresa tu contraseña"
+                required
+            >
+
+            <button type="submit">Iniciar sesión</button>
+
+            <p id="mensajeLogin"></p>
+
+        </form>
+
+    </section>
+
+    <!-- PANEL ADMINISTRADOR -->
+
+    <main id="panelAdmin" hidden>
+
+        <div class="admin-layout">
+
+            <!-- MENU LATERAL -->
+
+            <aside class="admin-sidebar">
+
+                <h2>VIDECLUB</h2>
+
+                <nav>
+
+                    <a href="#inicio-admin" class="activo">
+                        ▦ Panel principal
+                    </a>
+
+                    <a href="#peliculas-admin">🎬 Películas</a>
+
+                    <a href="#seccionClientes">👥 Clientes</a>
+
+                    <a href="#proveedores-admin">🚚 Proveedores</a>
+
+                    <a href="#inventario-admin">📦 Inventario</a>
+
+                    <a href="abastecimiento.html">📋 Abastecimiento</a>
+
+                    <a href="#alquileres-admin">🛒 Alquileres</a>
+
+                    <a href="#devoluciones-admin">↩️ Devoluciones</a>
+
+                    <a href="index.html">🏠 Volver al portal</a>
+
+                    <a href="peliculas.html" class="menu-item">🎬 Volver al catálogo de películas</a>
+
+                </nav>
+
+                <button type="button" id="cerrarSesion">
+                    Cerrar sesión
+                </button>
+
+            </aside>
+
+
+            <div class="admin-main">
+
+
+                <section id="inicio-admin">
+
+                    <h1>Panel de Administración</h1>
+
+                    <p>
+                        Bienvenido al sistema de administración
+                        de tu videoclub.
+                    </p>
+
+                    <p>
+                        Aquí tienes un resumen de tu negocio.
+                    </p>
+
+                    <div class="dashboard-estadisticas">
+
+                        <div class="estadistica-card">
+                            <span>🎬</span>
+                            <h3>Películas</h3>
+                            <p id="totalPeliculas">Cargando...</p>
+                            <small>Películas registradas</small>
+                        </div>
+
+                        <div class="estadistica-card">
+                            <span>👥</span>
+                            <h3>Clientes</h3>
+                            <p id="totalClientes">Cargando...</p>
+                            <small>Clientes registrados</small>
+                        </div>
+
+                        <div class="estadistica-card">
+                            <span>🚚</span>
+                            <h3>Proveedores</h3>
+                            <p id="totalProveedores">Cargando...</p>
+                            <small>Proveedores registrados</small>
+                        </div>
+
+                        <div class="estadistica-card">
+                            <span>📦</span>
+                            <h3>Inventario</h3>
+                            <p id="totalInventario">Cargando...</p>
+                            <small>Unidades disponibles</small>
+                        </div>
+
+                    </div>
+
+                </section>
+
+                <!-- esta seccion sera para agregar las peliculas-->
+
+                <section class="admin-seccion" id="peliculas-admin">
+
+                    <h2>Gestión de Películas</h2>
+
+                    <h3>Registrar película</h3>
+
+                    <form id="formularioPelicula">
+
+                        <label for="nombrePelicula">
+                            Nombre de la película
+                        </label>
+
+                        <input
+                            type="text"
+                            id="nombrePelicula"
+                            placeholder="Nombre de la película"
+                            required
+                        >
+
+                        <label for="generoPelicula">Género</label>
+
+                        <input
+                            type="text"
+                            id="generoPelicula"
+                            placeholder="Acción, comedia, terror..."
+                            required
+                        >
+
+                        <label for="precioPelicula">Precio (Bs.)</label>
+
+                        <input
+                            type="number"
+                            id="precioPelicula"
+                            min="0"
+                            step="0.01"
+                            placeholder="Precio"
+                            required
+                        >
+
+                        <label for="cantidadPelicula">
+                            Cantidad disponible
+                        </label>
+
+                        <input
+                            type="number"
+                            id="cantidadPelicula"
+                            min="0"
+                            step="1"
+                            placeholder="Cantidad"
+                            required
+                        >
+
+                        <label for="descripcionPelicula">
+                            Descripción
+                        </label>
+
+                        <textarea
+                            id="descripcionPelicula"
+                            placeholder="Descripción de la película"
+                        ></textarea>
+
+
+                        <label for="imagenPelicula">
+                            Fotografía o póster de la película
+                        </label>
+
+                        <input
+                            type="file"
+                            id="imagenPelicula"
+                            accept="image/jpeg,image/png,image/webp"
+                        >
+
+                        <img
+                            id="vistaPreviaPelicula"
+                            src=""
+                            alt="Vista previa del póster"
+                            hidden
+                            style="
+                                width: 150px;
+                                height: 210px;
+                                margin: 15px 0;
+                                border-radius: 10px;
+                                object-fit: cover;
+                            "
+                        >
+
+                        <button type="submit">
+                            Registrar película
+                        </button>
+
+                    </form>
+
+                    <h3>Películas registradas</h3>
+
+                    <div id="listaPeliculasAdmin">
+                        Cargando películas...
+                    </div>
+
+                </section>
+
+                <!-- Aqui registraremos clientes-->
+
+                <section class="admin-seccion" id="seccionClientes">
+
+                    <h2>Gestión de Clientes</h2>
+
+                    <p>
+                        Registra, consulta, edita y administra
+                        los datos de tus clientes.
+                    </p>
+
+                    <h3>Registrar cliente</h3>
+
+                    <form id="formularioCliente">
+
+                        <label for="nombreClienteAdmin">
+                            Nombre completo
+                        </label>
+
+                        <input
+                            type="text"
+                            id="nombreClienteAdmin"
+                            placeholder="Nombre del cliente"
+                            required
+                        >
+
+                        <label for="ciClienteAdmin">
+                            Carnet de identidad
+                        </label>
+
+                        <input
+                            type="text"
+                            id="ciClienteAdmin"
+                            placeholder="Número de CI"
+                            required
+                        >
+
+                        <label for="telefonoClienteAdmin">
+                            Teléfono
+                        </label>
+
+                        <input
+                            type="tel"
+                            id="telefonoClienteAdmin"
+                            placeholder="Número de teléfono"
+                        >
+
+                        <button type="submit">
+                            Registrar cliente
+                        </button>
+
+                        <button type="reset">
+                            Limpiar formulario
+                        </button>
+
+                    </form>
+
+                    <h3>Clientes registrados</h3>
+
+                    <input
+                        type="search"
+                        id="buscarClienteAdmin"
+                        placeholder="Buscar por nombre o CI"
+                    >
+
+                    <div id="listaClientesAdmin">
+                        Cargando clientes...
+                    </div>
+
+                </section>
+
+                <!-- Aqui registramos proveedores -->
+
+                <section class="admin-seccion" id="proveedores-admin">
+
+                    <h2>Gestión de Proveedores</h2>
+
+                    <p>
+                        Administra las empresas que suministran
+                        productos al videoclub.
+                    </p>
+
+                    <h3>Registrar proveedor</h3>
+
+                    <form id="formularioProveedor">
+
+                        <label for="nombreEmpresa">
+                            Nombre de la empresa
+                        </label>
+
+                        <input
+                            type="text"
+                            id="nombreEmpresa"
+                            placeholder="Nombre de la empresa"
+                            required
+                        >
+
+                        <label for="nitProveedor">NIT</label>
+
+                        <input
+                            type="text"
+                            id="nitProveedor"
+                            placeholder="NIT"
+                        >
+
+                        <label for="telefonoProveedor">Teléfono</label>
+
+                        <input
+                            type="text"
+                            id="telefonoProveedor"
+                            placeholder="Teléfono"
+                        >
+
+                        <label for="direccionProveedor">Dirección</label>
+
+                        <input
+                            type="text"
+                            id="direccionProveedor"
+                            placeholder="Dirección"
+                        >
+
+                        <label for="correoProveedor">
+                            Correo electrónico
+                        </label>
+
+                        <input
+                            type="email"
+                            id="correoProveedor"
+                            placeholder="Correo electrónico"
+                        >
+
+                        <button type="submit">
+                            Registrar proveedor
+                        </button>
+
+                        <button type="reset">
+                            Limpiar formulario
+                        </button>
+
+                    </form>
+
+                    <h3>Proveedores registrados</h3>
+
+                    <input
+                        type="search"
+                        id="buscarProveedor"
+                        placeholder="Buscar proveedor..."
+                    >
+
+                    <div id="listaProveedores">
+                        Cargando proveedores...
+                    </div>
+
+                </section>
+
+
+                <section class="admin-seccion" id="inventario-admin">
+
+                    <h2>Gestión de Inventario</h2>
+
+                    <p>
+                        Controla las existencias y disponibilidad
+                        de las películas del videoclub.
+                    </p>
+
+                    <div class="inventario-opciones">
+
+                        <div class="inventario-card">
+
+                            <h3>Abastecimiento</h3>
+
+                            <p>
+                                Registra entradas de películas
+                                y actualiza las existencias.
+                            </p>
+
+                            <a
+                                href="abastecimiento.html"
+                                class="btn-admin"
+                            >
+                                Gestionar Abastecimiento
+                            </a>
+
+                        </div>
+
+                        <div class="inventario-card">
+
+                            <h3>Proveedores</h3>
+
+                            <p>
+                                Consulta y administra tus proveedores.
+                            </p>
+
+                            <a
+                                href="#proveedores-admin"
+                                class="btn-admin"
+                            >
+                                Gestionar Proveedores
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </section>
+
+                <!-- Aqui gestionaremos los alquileres-->
+
+                <section class="admin-seccion" id="alquileres-admin">
+
+                    <h2>Gestión de Alquileres</h2>
+
+                    <p>
+                        Registra nuevos alquileres y consulta
+                        las operaciones realizadas.
+                    </p>
+
+                    <h3>Registrar nuevo alquiler</h3>
+
+                    <form id="formularioAlquiler">
+
+                        <label for="clienteAlquiler">
+                            Seleccionar cliente
+                        </label>
+
+                        <select id="clienteAlquiler" required>
+                            <option value="">
+                                Selecciona un cliente
+                            </option>
+                        </select>
+
+                        <label for="peliculaAlquiler">
+                            Seleccionar película
+                        </label>
+
+                        <select id="peliculaAlquiler">
+                            <option value="">
+                                Selecciona una película
+                            </option>
+                        </select>
+
+                        <label for="cantidadAlquiler">
+                            Cantidad
+                        </label>
+
+                        <input
+                            type="number"
+                            id="cantidadAlquiler"
+                            min="1"
+                            step="1"
+                            value="1"
+                            required
+                        >
+
+                        <button
+                            type="button"
+                            id="agregarPeliculaAlquiler"
+                        >
+                            Agregar película
+                        </button>
+
+                        <h3>Películas seleccionadas</h3>
+
+                        <div id="listaPeliculasAlquiler">
+                            No hay películas seleccionadas.
+                        </div>
+
+                        <h3>Total del alquiler</h3>
+
+                        <p id="totalAlquilerAdmin">
+                            Bs. 0.00
+                        </p>
+
+                        <button type="submit">
+                            Registrar alquiler
+                        </button>
+
+                    </form>
+
+                    <h3>Historial de alquileres</h3>
+
+                    <div id="listaAlquileresAdmin">
+                        Todavía no hay alquileres registrados.
+                    </div>
+
+                </section>
+
+                <!-- Aqui estaran las devoluciones -->
+
+                <section class="admin-seccion" id="devoluciones-admin">
+
+                    <h2>Gestión de Devoluciones</h2>
+
+                    <p>
+                        Consulta los alquileres y registra la devolución
+                        de las películas entregadas por los clientes.
+                    </p>
+
+                    <h3>Alquileres pendientes de devolución</h3>
+
+                    <div class="tabla-contenedor">
+
+                        <table class="tabla-admin">
+
+                            <thead>
+                                <tr>
+                                    <th>N°</th>
+                                    <th>Cliente</th>
+                                    <th>Películas</th>
+                                    <th>Total</th>
+                                    <th>Fecha</th>
+                                    <th>Estado</th>
+                                    <th>Acción</th>
+                                </tr>
+                            </thead>
+
+                            <tbody id="listaDevolucionesAdmin">
+
+                                <tr>
+                                    <td colspan="7">
+                                        Cargando alquileres...
+                                    </td>
+                                </tr>
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                </section>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <footer>
+        <p>Videoclub - Sistema de Administración</p>
+    </footer>
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+    <script src="js/supabase.js"></script>
+
+    <script src="js/login.js"></script>
+
+    <script src="js/administrador.js"></script>
+
+    <script src="js/clientes.js"></script>
+
+    <script src="js/proveedores.js"></script>
+
+    <script src="js/dashboard.js"></script>
+
+    <script src="js/alquileres.js"></script>
+
+    <script src="js/devoluciones.js"></script>
+
+</body>
+</html>
